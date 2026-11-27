@@ -26,6 +26,7 @@ Check out my [speaker rider](./speaker-rider.md) if you'd like me to speak at yo
 
 Date|Conference/Meetup|Talk
 :---------:|:---------------:|:--:|
+| 27 November '26 | [Dose de Telemetria](https://www.youtube.com/@DoseDeTelemetria) | [Papo de corredor: o que rolou na KubeCon](https://www.youtube.com/watch?v=hhXspIijS4s) |
 | 12 November '26 | [KubeConNA 2026](https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/program/schedule/?id=1340074) | Your Voice on Stage: The Delivery & Storytelling Lab |
 | 9 November '26 | [Platform Engineering Day](https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/co-located-events/cncf-hosted-co-located-schedule/?id=1249654) | Automated Resource Allocation Driven by Service Level Objectives |
 | 9 November '26 | [Observability Day](https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/co-located-events/cncf-hosted-co-located-schedule/?id=1259095) | OTel and Linkerd: A Match Made in Observability Heaven |
